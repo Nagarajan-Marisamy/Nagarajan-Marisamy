@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Nagarajan M - B.Tech IT student building secure software" width="100%"/>
+  <img src="./banner.svg" alt="Nagarajan M - B.Tech IT student, Co-Founder at Nexavanta Tech Solutions" width="100%"/>
 </p>
 
 <p align="center">
@@ -12,14 +12,14 @@
 
 ## 👋 About me
 
-I'm a **B.Tech Information Technology** student at **KPR Institute of Engineering and Technology**, Coimbatore (2026 – 2029), who arrived from a **Diploma in Electronics and Communication Engineering** (CGPA 8.75/10).
+I'm a **B.Tech Information Technology** student at **KPR Institute of Engineering and Technology**, Coimbatore (2026 – 2029), and **Co-Founder of Nexavanta Tech Solutions**. I came to IT from a **Diploma in Electronics and Communication Engineering** at CIT Sandwich Polytechnic College (2023 – 2026, CGPA 8.75/10).
 
 That mix is my edge. I started with circuits, sensors and microcontrollers, and now I write software that protects things. I like projects where hardware thinking and security thinking meet, where a bug is not just a crash but a door someone can walk through.
 
 - 🔐 Building **secure software**: hashing, access control, audit logs, attack prevention
 - 🔌 Comfortable down at the **hardware layer**: ESP32, PCB design, sensors
 - 🏪 Running **NAGA MOBILES**, my family phone shop, so I know what real users and real deadlines look like
-- 🎯 Placement Coordinator and ECE Association Treasurer in my diploma years
+- 🎯 Placement Coordinator (aptitude training, mock group discussions) and ECE Association Treasurer in my diploma years
 
 ```python
 class Nagarajan:
@@ -29,6 +29,22 @@ class Nagarajan:
     learning  = ["AWS", "Networking", "Databases"]
     motto     = "Build it useful. Then build it safe."
 ```
+
+---
+
+## 💼 Experience
+
+### 🚀 Co-Founder · Nexavanta Tech Solutions
+*Coimbatore · Oct 2026 – Present*
+- Co-founded an MSME-registered technology consultancy delivering software and technology solutions
+- Contribute to business development, product planning and solution development
+- Work on client requirements across web, mobile and emerging technologies
+
+### 🏭 Industrial Intern · Salzer Electronics Limited
+*Coimbatore · May – Jun 2025*
+- Gained exposure to electrical and electronic component manufacturing
+- Observed component assembly, testing procedures and industrial practices
+- Learned how industrial workflows and quality control operate
 
 ---
 
